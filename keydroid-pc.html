@@ -15,13 +15,8 @@
       color: #1f2937;
       background: #f9fafb;
     }
-    @media (prefers-color-scheme: dark) {
-      body { color: #e5e7eb; background: #000000; }
-      .card { background: #111827; border-color: #1f2937; }
-      a.secondary { color: #34d399; }
-    }
     h1 { color: #059669; margin-bottom: 6px; font-size: 2rem; }
-    .subtitle { color: #6b7280; margin-top: 0; margin-bottom: 24px; }
+    .subtitle { color: #4b5563; margin-top: 0; margin-bottom: 24px; }
     .card {
       background: #ffffff;
       border: 1px solid #e5e7eb;
@@ -44,13 +39,21 @@
     ol { padding-left: 20px; }
     li { margin-bottom: 10px; }
     code {
-      background: rgba(5, 150, 105, 0.12);
+      background: rgba(5, 150, 105, 0.14);
       padding: 2px 6px;
       border-radius: 6px;
       font-size: 0.92em;
     }
+    .muted { font-size: 0.9rem; color: #4b5563; }
     .meta { color: #6b7280; font-size: 0.88rem; margin-top: 26px; }
     a.secondary { color: #059669; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e7eb; background: #000000; }
+      h1 { color: #34d399; }
+      .subtitle, .muted, .meta { color: #9ca3af; }
+      .card { background: #111827; border-color: #1f2937; color: #e5e7eb; }
+      a.secondary { color: #34d399; }
+    }
   </style>
 </head>
 <body>
@@ -60,12 +63,12 @@
   <div class="card">
     <p style="margin-top:0;"><strong>One-Click Windows 11 Companion Utility</strong> (v1.0.15 &bull; ~2.9 MB ZIP)</p>
     <p>
-      <a class="btn" href="https://drive.google.com/uc?export=download&id=1j7RpHiFCEOLHzYZN_ybUI7bQxFk4VZuG">
+      <a class="btn" href="https://lifeisaconstruct.github.io/Keydroid_Windows_Setup.zip" download>
         Download Keydroid for Windows 11 (.zip)
       </a>
     </p>
-    <p style="margin-bottom:0;font-size:0.9rem;color:#6b7280;">
-      Includes <code>Keydroid.exe</code> and <code>KeydroidCamSource.dll</code> (signed-driver friendly, 0 threats in Windows Defender).
+    <p class="muted" style="margin-bottom:0;">
+      Direct download — no sign-in required. Includes <code>Keydroid.exe</code> and <code>KeydroidCamSource.dll</code> (0 threats in Windows Defender).
     </p>
   </div>
 
